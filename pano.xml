@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour apprev="22555" appversion="8.0.2" hassounds="0" start="node5">
+  <panorama id="node5">
+    <input height="1024" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1024">
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="1" preload="1" width="512"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="0.00" author="" capturedatetime="2026-08-03T19:40:28" comment="" copyright="" customnodeid="" datetime="" description="" heading="-177.83" hideinlist="0" info="" latitude="-22.82202971" longitude="-43.00369408" nodeid="node5" source="" tags="SEMTRIPE" title=""/>
+    <view fovmode="2" pannorth="-177.83">
+      <start fov="115" pan="-178.82" projection="4" tilt="0.08"/>
+      <flyin fov="360" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="7.01895" id="Point01" pan="176.648" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node6}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node6">
+    <input height="1024" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1024">
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="1" preload="1" width="512"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="0.00" author="" capturedatetime="2026-08-03T19:40:28" comment="" copyright="" customnodeid="" datetime="" description="" heading="-172.087" hideinlist="0" info="" latitude="-22.82196688" longitude="-43.00368749" nodeid="node6" source="" tags="SEMTRIPE" title=""/>
+    <view fovmode="2" pannorth="-172.087">
+      <start fov="115" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="7.01895" id="Point01" pan="2.39123" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node5}"/>
+      <hotspot description="" distance="7.61168" id="Point02" pan="-178.83" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node11}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node11">
+    <input height="1024" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1024">
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="1" preload="1" width="512"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="0.00" author="" capturedatetime="2026-08-03T16:54:18" comment="" copyright="" customnodeid="" datetime="" description="" heading="-269.763" hideinlist="0" info="" latitude="-22.82189890" longitude="-43.00367877" nodeid="node11" source="" tags="SEMTRIPE" title=""/>
+    <view fovmode="2" pannorth="-269.763">
+      <start fov="115" pan="0" projection="4" tilt="0"/>
+      <flyin fov="360" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="7.61168" id="Point01" pan="-96.5056" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node6}"/>
+      <hotspot description="" distance="8.25774" id="Point02" pan="177.366" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node7}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node7">
+    <input height="1024" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1024">
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="1" preload="1" width="512"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="0.00" author="" capturedatetime="2026-08-03T19:40:28" comment="" copyright="" customnodeid="" datetime="" description="" heading="0" hideinlist="0" info="" latitude="-22.82189518" longitude="-43.00375924" nodeid="node7" source="" tags="SEMTRIPE" title=""/>
+    <view fovmode="2" pannorth="0">
+      <start fov="115" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="8.25774" id="Point01" pan="-92.8713" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node11}"/>
+      <hotspot description="" distance="7.97892" id="Point02" pan="-7.92962" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node8}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node8">
+    <input height="1024" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1024">
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="1" preload="1" width="512"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="0.00" author="" capturedatetime="2026-08-03T19:40:28" comment="" copyright="" customnodeid="" datetime="" description="" heading="89.7894" hideinlist="0" info="" latitude="-22.82182411" longitude="-43.00374850" nodeid="node8" source="" tags="SEMTRIPE" title=""/>
+    <view fovmode="2" pannorth="89.7894">
+      <start fov="115" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="7.97892" id="Point01" pan="-98.1402" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node7}"/>
+      <hotspot description="" distance="8.18592" id="Point02" pan="177.384" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node9}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node9">
+    <input height="1024" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1024">
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="1" preload="1" width="512"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="0.00" author="" capturedatetime="2026-08-03T16:55:25" comment="" copyright="" customnodeid="" datetime="" description="" heading="-365.341" hideinlist="0" info="" latitude="-22.82182102" longitude="-43.00382830" nodeid="node9" source="" tags="SEMTRIPE" title=""/>
+    <view fovmode="2" pannorth="-365.341">
+      <start fov="115" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="8.18592" id="Point01" pan="-97.7461" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node8}"/>
+      <hotspot description="" distance="4.8114" id="Point02" pan="174.647" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node10}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node1">
+    <input height="1024" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1024">
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="1" preload="1" width="512"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="0.00" author="" capturedatetime="2026-08-03T07:24:54" comment="" copyright="" customnodeid="" datetime="" description="" heading="9.33765" hideinlist="0" info="" latitude="-22.82186490" longitude="-43.00389938" nodeid="node1" source="" tags="SEMTRIPE" title=""/>
+    <view fovmode="2" pannorth="9.33765">
+      <start fov="115" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="7.28428" id="Point01" pan="-80.1288" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node10}"/>
+      <hotspot description="" distance="6.88069" id="Point02" pan="-130.933" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node2}"/>
+      <hotspot description="" distance="7.31256" id="Point03" pan="148.909" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node3}"/>
+      <hotspot description="" distance="7.84315" id="Point04" pan="91.2775" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node4}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node2">
+    <input height="1024" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1024">
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="1" preload="1" width="512"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="0.00" author="" capturedatetime="2026-08-03T07:24:56" comment="" copyright="" customnodeid="" datetime="" description="" heading="-35.7829" hideinlist="0" info="" latitude="-22.82191249" longitude="-43.00385647" nodeid="node2" source="" tags="SEMTRIPE" title=""/>
+    <view fovmode="2" pannorth="-35.7829">
+      <start fov="115" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="6.88069" id="Point01" pan="3.94618" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node1}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input height="1024" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1024">
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="1" preload="1" width="512"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="0.00" author="" capturedatetime="2026-08-03T07:24:58" comment="" copyright="" customnodeid="" datetime="" description="" heading="25.9126" hideinlist="0" info="" latitude="-22.82191496" longitude="-43.00394565" nodeid="node3" source="" tags="SEMTRIPE" title=""/>
+    <view fovmode="2" pannorth="25.9126">
+      <start fov="115" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="7.31256" id="Point01" pan="-14.5162" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node1}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node4">
+    <input height="1024" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1024">
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="1" preload="1" width="512"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="0.00" author="" capturedatetime="2026-08-03T07:25:02" comment="" copyright="" customnodeid="" datetime="" description="" heading="24.261" hideinlist="0" info="" latitude="-22.82185501" longitude="-43.00397515" nodeid="node4" source="" tags="SEMTRIPE" title=""/>
+    <view fovmode="2" pannorth="24.261">
+      <start fov="115" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="7.84315" id="Point01" pan="-73.7992" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node1}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <panorama id="node10">
+    <input height="1024" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="1022" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="1024">
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="1" preload="1" width="512"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="0.00" author="" capturedatetime="2026-08-03T19:40:28" comment="" copyright="" customnodeid="" datetime="" description="" heading="0" hideinlist="0" info="" latitude="-22.82186429" longitude="-43.00382831" nodeid="node10" source="" tags="SEMTRIPE" title=""/>
+    <view fovmode="2" pannorth="0">
+      <start fov="115" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fov="1" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
+    </view>
+    <hotspots>
+      <hotspot description="" distance="4.8114" id="Point01" pan="-0.0122049" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node9}"/>
+      <hotspot description="" distance="7.28428" id="Point02" pan="90.5335" skinid="ht_node" target="$fwd" tilt="0" title="" url="{node1}"/>
+    </hotspots>
+    <media/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+  </panorama>
+  <masternode>
+    <userdata author="" comment="" copyright="" description="" tags="" title="" uuid="{d1d14523-0e79-4e01-acc4-e5743f6d5623}"/>
+    <transition blendcolor="0x000000" blendtime="0.5" delay="none" enabled="1" softedge="0" type="mesh" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="7" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <flyintransition enabled="1" speed="2.00"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+    <hotspots smoothmovement="0">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+    </hotspots>
+  </masternode>
+</tour>
