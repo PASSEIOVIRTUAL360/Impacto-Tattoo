@@ -1,7 +1,7 @@
 // Garden Gnome Software - Skin
 // Pano2VR 8.0.2/22555
 // Filename: DFFSFSDFDS.ggsk
-// Generated 2026-08-03T20:44:38Z
+// Generated 2026-08-03T21:16:48Z
 
 function pano2vrSkin(player,base) {
 	player.addVariable('vis_thumbnails', 2, false, { ignoreInState: 0  });
